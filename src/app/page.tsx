@@ -169,7 +169,7 @@ export default function Home() {
       </main>
       <footer className="app-footer">
         <div className="container">
-          Copyright by <a href="https://badai.tech/" target="_blank" rel="noopener noreferrer">BAD AI</a>
+          Copyright by <a href="https://bad.ai.id/" target="_blank" rel="noopener noreferrer">BAD AI</a>
         </div>
       </footer>
     </>
